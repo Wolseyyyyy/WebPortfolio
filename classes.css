@@ -1,0 +1,40 @@
+.text-heading {
+    font-size: 3rem;
+}
+
+.text-heading2 {
+    font-size: 3rem;
+    color: black;
+}
+
+.box {
+    padding: 1rem;
+}
+
+.container-col {
+    display: flex;
+}
+
+.body-header {
+    margin: 1rem;
+}
+
+.highlight {
+    background-color: #FFB000;
+    color: black;
+    padding: 0 1rem;
+}
+
+.text-body1 {
+    text-indent: 5vw;
+    text-align: justify;
+    font-size: 1.5rem;
+    line-height: 2;
+}
+
+.text-body2 {
+    text-align:center;
+    white-space: pre;
+    font-size: 0.5rem;
+    line-height:0.5;
+}
