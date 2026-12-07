@@ -1,0 +1,62 @@
+@font-face {
+    font-family: Bedstead;
+    src: url('fonts/bedstead-extended.otf');
+}
+
+
+
+img {
+    padding: 1rem;
+    border: 0.25rem solid #FFB000;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    border: 0.25rem solid #FFB000;
+    margin: 2.5rem 10rem 2.5rem 10rem;
+}
+
+p {
+    margin: 0;
+    font-family: Bedstead;
+    color: #FFB000;
+}
+
+button {
+    margin: 0;
+    font-family: Bedstead;
+    padding: 0;
+    font-size: 1.60rem;
+
+    background-color:black;
+    color: #FFB000;
+}
+
+button:hover {
+    background-color: #FFB000;
+    color: black;
+    cursor: pointer
+}
+
+button:active {
+    background-color:black;
+    color: #FFB000;
+}
+
+
+li {
+    margin: 0;
+    font-family: Bedstead;
+    background-color: #FFB000;
+}
+
+
+
+
+
+
+
+
+
+
+
