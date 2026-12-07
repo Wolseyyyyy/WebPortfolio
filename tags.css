@@ -5,7 +5,10 @@
 
 
 
-
+img {
+    padding: 1rem;
+    border: 0.25rem solid #FFB000;
+}
 
 body {
     background-color: rgb(0, 0, 0);

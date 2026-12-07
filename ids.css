@@ -13,86 +13,6 @@
     text-align: right;
 }
 
-#button-home {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-home:hover {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-about-me {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-about-me:hover {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-educational-background {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-educational-background:hover {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-strengths-weaknesses {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-strengths-weaknesses:hover {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-values-principles {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-values-principles:hover {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-vision-mission {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-vision-mission:hover {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-achievements-milestones {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-achievements-milestones:hover {
-    border: solid #FFB000;
-    border-width: 0 0.25rem 0.25rem 0;
-}
-
-#button-best-works {
-    border: solid #FFB000;
-    border-width: 0 0 0.25rem 0;
-}
-
-#button-best-works:hover {
-    border: solid #FFB000;
-    border-width: 0 0 0.25rem 0;
-}
-
 #footer {
     position: sticky;
     top: 100vh;
@@ -154,10 +74,7 @@
     padding: 1rem;
 }
 
-#image img {
-    padding: 1rem;
-    border: 0.25rem solid #FFB000;
-}
+
 
 #image p {
     font-size: 1.5rem;
@@ -173,4 +90,9 @@
     font-size: 1rem;
     text-indent: 5vw;
     text-align: justify;
+}
+
+#button-active {
+    color: black;
+    background-color: #FFB000;
 }

@@ -38,3 +38,26 @@
     font-size: 0.5rem;
     line-height:0.5;
 }
+
+.button-tab {
+    padding: 1rem;
+    border: solid #FFB000;
+    border-width: 0 0.25rem 0.25rem 0;
+}
+
+.button-tab:hover {
+    border: solid #FFB000;
+    border-width: 0 0.25rem 0.25rem 0;
+}
+
+.button-tab-end {
+    padding: 1rem;
+    border: solid #FFB000;
+    border-width: 0 0 0.25rem 0;
+}
+
+.button-tab-end:hover {
+    padding: 1rem;
+    border: solid #FFB000;
+    border-width: 0 0 0.25rem 0;
+}
